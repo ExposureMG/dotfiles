@@ -1,0 +1,21 @@
+[submodule "home/zsh/.config/zsh/src/themes/agkozak-zsh-prompt"]
+	path = home/zsh/.config/zsh/src/themes/agkozak-zsh-prompt
+	url = https://github.com/agkozak/agkozak-zsh-prompt
+[submodule "home/zsh/.config/zsh/src/plugins/zsh-z"]
+	path = home/zsh/.config/zsh/src/plugins/zsh-z
+	url = https://github.com/agkozak/zsh-z
+[submodule "home/zsh/.config/zsh/src/plugins/completions"]
+	path = home/zsh/.config/zsh/src/plugins/completions
+	url = https://github.com/zsh-users/zsh-completions
+[submodule "home/zsh/.config/zsh/src/plugins/fast-syntax-highlighting"]
+	path = home/zsh/.config/zsh/src/plugins/fast-syntax-highlighting
+	url = https://github.com/zdharma-continuum/fast-syntax-highlighting
+[submodule "home/zsh/.config/zsh/src/plugins/fzf"]
+	path = home/zsh/.config/zsh/src/plugins/fzf
+	url = https://github.com/aloxaf/fzf-tab
+[submodule "home/zsh/.config/zsh/src/plugins/autosuggestions"]
+	path = home/zsh/.config/zsh/src/plugins/autosuggestions
+	url = https://github.com/zsh-users/zsh-autosuggestions
+[submodule "home/zsh/.config/zsh/src/plugins/z"]
+	path = home/zsh/.config/zsh/src/plugins/z
+	url = https://github.com/agkozak/zsh-z
